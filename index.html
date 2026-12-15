@@ -2,149 +2,255 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Trade With Amruta — Telegram Channel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bajrang | Bhajan Marg</title>
+<meta name="description" content="Bajrang - Bhajan, Devotional Music and Spiritual Content">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --tg-blue-1:#2AABEE; --tg-blue-2:#229ED9;
-    --ink:#1C2733; --muted:#6B7A8D; --card:#ffffff;
-    --green:#1E8F5A; --red:#B8322F;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html,body{
-    height:100%; font-family:'Poppins',sans-serif; color:var(--ink);
-    background:radial-gradient(circle at 50% -10%, #EAF6FF 0%, #F4F9FC 45%, #EDF2F6 100%);
-  }
-  body{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:18px;}
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  .page{
-    width:100%; max-width:400px; min-height:min(760px,96vh);
-    background:var(--card); border-radius:28px;
-    box-shadow:0 30px 60px -20px rgba(20,60,90,0.25), 0 0 0 1px rgba(20,60,90,0.05);
-    display:flex; flex-direction:column; align-items:center;
-    padding:30px 24px 20px; position:relative; overflow:hidden;
-  }
-  .page::before{
-    content:''; position:absolute; top:-120px; left:50%; transform:translateX(-50%);
-    width:320px; height:220px; pointer-events:none;
-    background:radial-gradient(circle, rgba(42,171,238,0.22) 0%, rgba(42,171,238,0) 70%);
-  }
-
-  /* ---------- Logo (moves) ---------- */
-  .logo-wrap{position:relative; margin-top:4px; animation:float 3.6s ease-in-out infinite;}
-  @keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
-  .logo-ring{
-    position:absolute; inset:-10px; border-radius:50%;
-    background:linear-gradient(135deg,var(--green),var(--red));
-    opacity:0.2; filter:blur(8px); animation:ring-pulse 2.6s ease-in-out infinite;
-  }
-  @keyframes ring-pulse{0%,100%{transform:scale(1);opacity:0.2;}50%{transform:scale(1.14);opacity:0.38;}}
-  .logo{
-    width:128px; height:128px; border-radius:50%; overflow:hidden; position:relative;
-    border:4px solid #fff;
-    box-shadow:0 14px 28px -10px rgba(20,40,60,0.45), 0 0 0 1px rgba(20,40,60,0.08);
-    background:#ddd;
-  }
-  .logo img{width:100%; height:100%; object-fit:cover; display:block;}
-
-  h1{margin-top:20px; font-size:23px; font-weight:700; letter-spacing:-0.01em; text-align:center;}
-  .tagline{margin-top:6px; font-size:14px; font-weight:500; color:var(--tg-blue-2); text-align:center;}
-  .desc{margin-top:12px; font-size:13.5px; line-height:1.6; color:var(--muted); text-align:center; max-width:290px;}
-
-  /* ---------- CTA (kept high) ---------- */
-  .cta{margin-top:22px; width:100%; position:relative;}
-  .btn{
-    display:flex; align-items:center; justify-content:center; gap:10px; width:100%;
-    background:linear-gradient(135deg,var(--tg-blue-1),var(--tg-blue-2));
-    color:#fff; font-family:'Poppins'; font-weight:600; font-size:16px;
-    padding:16px 20px; border-radius:16px; text-decoration:none;
-    box-shadow:0 12px 26px -8px rgba(34,158,217,0.55);
-    position:relative; z-index:1; cursor:pointer;
-  }
-  .btn svg{width:19px; height:19px;}
-
-  .free-tag{margin-top:12px; display:flex; align-items:center; justify-content:center; gap:6px; font-size:12px; font-weight:500; color:var(--muted);}
-  .free-tag .dot{width:7px; height:7px; border-radius:50%; background:#3FB68A; box-shadow:0 0 0 3px rgba(63,182,138,0.2); animation:blink 1.6s ease-in-out infinite;}
-  @keyframes blink{0%,100%{opacity:1;}50%{opacity:0.35;}}
-
-  .stats{margin-top:26px; width:100%; display:flex; border-top:1px solid #EEF2F6; padding-top:18px;}
-  .stat{flex:1; text-align:center;}
-  .stat .n{font-weight:700; font-size:16px;}
-  .stat .l{font-size:10.5px; color:var(--muted); margin-top:3px; text-transform:uppercase; letter-spacing:0.03em;}
-
-  .spacer{flex:1;}
-  .ads{width:100%; margin-top:24px; text-align:center; font-size:11px; color:var(--muted);}
-  .ads a{color:var(--tg-blue-2); font-weight:500; text-decoration:none;}
-  .ads a:hover{text-decoration:underline;}
-
-  footer{
-    width:100%; margin-top:14px; padding-top:14px; border-top:1px solid #EEF2F6;
-    display:flex; flex-wrap:wrap; justify-content:center; gap:6px 14px;
-  }
-  footer a{font-size:10.5px; color:var(--muted); text-decoration:none;}
-  footer a:hover{color:var(--tg-blue-2);}
-
-  @media (prefers-reduced-motion: reduce){
-    .logo-wrap,.logo-ring,.free-tag .dot{animation:none !important;}
-  }
-</style>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1408315431275510');
+
+fbq('init', '1827533685192592');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1408315431275510&ev=PageView&noscript=1"
-/></noscript>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1827533685192592&ev=PageView&noscript=1"
+alt="">
+</noscript>
 <!-- End Meta Pixel Code -->
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f5f0;
+    color: #30251d;
+    min-height: 100vh;
+    padding: 24px 14px;
+}
+
+.page {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+}
+
+.main-card {
+    background: #fff;
+    border: 1px solid #eee5d8;
+    border-radius: 28px;
+    padding: 28px 20px 25px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(75, 51, 24, .07);
+    overflow: hidden;
+}
+
+.top-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 16px;
+    background: #fff3df;
+    border: 1px solid #f4dfbd;
+    border-radius: 50px;
+    color: #98601e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .2px;
+    margin-bottom: 27px;
+}
+
+.label-icon {
+    font-size: 15px;
+}
+
+.profile-frame {
+    width: 142px;
+    height: 142px;
+    margin: 0 auto 20px;
+    padding: 7px;
+    background: #fff;
+    border-radius: 50%;
+    border: 1px solid #f0e4d3;
+    box-shadow: 0 9px 28px rgba(100, 65, 25, .12);
+}
+
+.profile-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d69a42;
+}
+
+h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 900;
+    letter-spacing: -.8px;
+    color: #352619;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #a66b24;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #786b5d;
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 500;
+    margin: 0 auto 25px;
+    max-width: 330px;
+}
+
+.join-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 62px;
+    padding: 15px 12px;
+    border-radius: 17px;
+    background: linear-gradient(110deg, #d99b43, #a96518);
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    box-shadow: 0 9px 22px rgba(160, 98, 25, .23);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.join-button:active {
+    transform: scale(.98);
+}
+
+.arrow {
+    font-size: 22px;
+}
+
+.footer {
+    text-align: center;
+    color: #a49a8e;
+    font-size: 11px;
+    padding: 20px 5px 5px;
+}
+
+@media (min-width: 600px) {
+    body {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .main-card {
+        padding: 35px 30px 30px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-card {
+        padding: 24px 14px 20px;
+        border-radius: 23px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .join-button {
+        font-size: 15px;
+    }
+}
+</style>
 </head>
+
 <body>
-  <div class="page">
 
-    <div class="logo-wrap">
-      <div class="logo-ring"></div>
-      <div class="logo"><img alt="King of Nifty" src="https://i.ibb.co/GyNsTRM/logo.png"></div>
-    </div>
+<div class="page">
 
-    <h1>Trade With Amruta</h1>
-    <div class="tagline">📈 Trade With Amruta · Market Educator</div>
-    <p class="desc">Daily market updates, education &amp; live analysis &mdash; delivered straight to your Telegram.</p>
+    <main class="main-card">
 
-    <div class="cta">
-      <a class="btn" id="joinBtn" href="https://telegram.me/+IL4-l8GGrFAyMzE1" target="_blank" rel="noopener" onclick="try{fbq('track','Lead');}catch(e){}">
-        <svg viewBox="0 0 24 24" fill="#fff"><path d="M21.5 4.5L2.5 12.1c-1.2.5-1.2 1.2-.2 1.5l4.9 1.5 1.9 5.8c.2.7.4.9 1 .9.5 0 .7-.2 1-.5l2.4-2.3 5 3.6c.9.5 1.6.2 1.8-.8l3.3-15.5c.3-1.3-.5-1.9-1.6-1.4z"/></svg>
-        Join Telegram Channel
-      </a>
-    </div>
-    <div class="free-tag"><span class="dot"></span> 100% Free &amp; Instant Access</div>
+        <div class="top-label">
+            <span class="label-icon">🪔</span>
+            Bhajan &amp; Spiritual Content
+        </div>
 
-    <div class="stats">
-      <div class="stat"><div class="n">Daily</div><div class="l">Updates</div></div>
-      <div class="stat"><div class="n">Live</div><div class="l">Analysis</div></div>
-      <div class="stat"><div class="n">Free</div><div class="l">Access</div></div>
-    </div>
+        <div class="profile-frame">
+            <img src="https://i.ibb.co/B52GHsgr/logo.png" alt="Bajrang">
+        </div>
 
-    <div class="spacer"></div>
+        <h1>Bajrang</h1>
 
-    <div class="ads">Ads By <a href="https://wa.me/917878635906" target="_blank" rel="noopener">Ads2laabh</a></div>
+        <div class="subtitle">
+            🙏 Bhajan Marg Learning Channel 🙏
+        </div>
 
-    <footer>
-      <a href="#">Privacy Policy</a>
-      <a href="#">Terms &amp; Conditions</a>
-      <a href="#">Disclaimer</a>
-      <a href="#">Contact Us</a>
+        <p class="description">
+            Discover devotional bhajans, spiritual thoughts,
+            peaceful music and inspiring content for your
+            daily spiritual journey.
+        </p>
+
+        <a href="https://t.me/+Rt1vyHTidzNhMWVl"
+           class="join-button"
+           target="_blank"
+           rel="noopener noreferrer">
+            Join Telegram Channel
+            <span class="arrow">➜</span>
+        </a>
+
+    </main>
+
+    <footer class="footer">
+        © 2026 Bajrang. All Rights Reserved.
     </footer>
-  </div>
+
+</div>
+
 </body>
 </html>
